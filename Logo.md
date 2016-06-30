@@ -3,12 +3,12 @@ Since torgo uses ANTLR for language parsing, a grammar file is used to specify t
  * [Logo Grammar](https://raw.githubusercontent.com/ZenHarbinger/torgo/master/src/main/java/org/tros/logo/antlr/logo.g4)
 
 # [Logo](https://en.wikipedia.org/wiki/Logo_(programming_language)) Commands
-Commands in Torogo are case sensitive!
+Commands in Torgo are case sensitive!
 ###repeat
 Repeat is a command for repeating a block of code a specified number of times.
 
 ###fd | forward
-Fd is for foward; which tells the turtle to move a specified number of pixels forward.
+Fd is for forward; which tells the turtle to move a specified number of pixels forward.
 
 ###bk | backward
 Bk is for backward; which tells the turtle to move a specified number of pixel backward.
@@ -48,7 +48,7 @@ Set a variable value at a local level.
 
 ###if
 If blocks allow condition testing.  If the condition is true, then the internal block is executed.
-Supported contional testing are:
+Supported conditional testing are:
   *  '<' 
   *  '>' 
   *  '=='
