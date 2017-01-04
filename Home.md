@@ -15,5 +15,5 @@ This project was inspired by [Tortue](http://tortue.sourceforge.net/).
 Torgo currently supports logo; jvmBasic and lisp are in development.  The version of logo supported is mostly a super-set of common commands.
 
 ### Compile and Run
- 1. `mvn clean package`
- 2. `java -jar target/torgo-1.0.6.jar`
+ 1. `mvn -DskipTests clean package`
+ 2. `java -jar target/torgo-1.4.1.jar`
